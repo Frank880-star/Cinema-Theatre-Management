@@ -9,8 +9,8 @@ obj/
 # User-specific files
 *.user
 *.suo
-*.cache
 
 # Temporary files
 *.tmp
 *.log
+*.cache
